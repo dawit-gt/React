@@ -3,23 +3,13 @@ import './App.css';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
+    <div className='App'>
+      <header className='App-header'>
+        <h1>Enbla</h1>
+        <p>Restaurant reservation apps streamline the dining experience by allowing users to book tables in advance. They provide information about restaurant availability, reviews, and menus, contributing to a more organized and enjoyable dining experience.</p>
       </header>
     </div>
-  );
+    );
 }
 
 export default App;
